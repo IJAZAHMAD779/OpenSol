@@ -22,30 +22,42 @@
   </div>
   <header class="site-header">
     <div class="container flex v-center space-between">
-      <a class="logo" href="index.html"><img src="assets/images/OpenSol Global Logo-02.png" alt="OpenSol Global" /></a>
+      <a class="logo" href="index.html"><img src="assets/Design-OG/OpenSol Global Logo-Web.png" alt="OpenSol Global" /></a>
       <nav class="main-nav" aria-label="Primary">
         <button class="nav-toggle" aria-expanded="false" aria-controls="primary-menu">☰</button>
         <ul id="primary-menu" class="menu">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li class="has-submenu">
-            <a href="solutions.html" class="submenu-toggle" data-expand-mobile aria-expanded="false" aria-haspopup="true" aria-controls="solutions-sub">Solutions</a>
-            <ul id="solutions-sub" class="submenu" aria-label="Solutions submenu">
+          <li class="home-icon"><a href="index.html" aria-label="Home"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg></a></li>
+          <li>
+            <a href="about.html">
+              <span class="menu-title">About</span>
+            </a>
+          </li>
+          <li class="has-dropdown">
+            <a href="solutions.html" class="dropdown-toggle">
+              <span class="menu-title">Solutions</span>
+            </a>
+            <ul class="dropdown-menu">
               <li><a href="solutions.html#vehicleos">vehicleOS</a></li>
               <li><a href="solutions.html#invoicenow">invoiceNow</a></li>
               <li><a href="solutions.html#cerp">CERP</a></li>
             </ul>
           </li>
-          <li class="has-submenu">
-            <a href="#" class="submenu-toggle" data-expand-mobile aria-expanded="false" aria-haspopup="true" aria-controls="industries-sub">Industries</a>
-            <ul id="industries-sub" class="submenu" aria-label="Industries submenu">
+          <li class="has-dropdown">
+            <a href="industries.html" class="dropdown-toggle">
+              <span class="menu-title">Industries</span>
+            </a>
+            <ul class="dropdown-menu">
               <li><a href="industries.html#automobile">Automobile</a></li>
               <li><a href="industries.html#manufacturing">Manufacturing</a></li>
               <li><a href="industries.html#retail">Retail</a></li>
               <li><a href="industries.html#wholesale">Wholesale</a></li>
             </ul>
           </li>
-          <li><a href="contact.html" class="active">Contact</a></li>
+          <li>
+            <a href="contact.html" class="active">
+              <span class="menu-title">Contact</span>
+            </a>
+          </li>
         </ul>
       </nav>
     </div>
@@ -143,10 +155,18 @@
       <div class="col">
         <h2>Connect With Us</h2>
         <ul class="social-list">
-          <li><a href="#" aria-label="Facebook" class="soc fb">f</a></li>
-          <li><a href="#" aria-label="Twitter" class="soc tw">t</a></li>
-          <li><a href="#" aria-label="Google Plus" class="soc gp">g+</a></li>
-          <li><a href="#" aria-label="LinkedIn" class="soc in">in</a></li>
+          <li><a href="#" aria-label="Facebook" class="soc fb">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.675 0H1.325C.593 0 0 .593 0 1.326v21.348C0 23.406.593 24 1.325 24H12.82v-9.294H9.692V11.08h3.128V8.414c0-3.1 1.893-4.788 4.657-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.796.716-1.796 1.767v2.316h3.587l-.467 3.626h-3.12V24h6.116C23.406 24 24 23.406 24 22.674V1.326C24 .593 23.406 0 22.675 0z"/></svg>
+          </a></li>
+          <li><a href="#" aria-label="X" class="soc x">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2H22L14.5 10.833 23.18 22H16.41l-5.03-6.682L5.52 22H1.76l8.06-9.293L1.5 2h6.93l4.545 5.997L18.244 2zm-2.4 17.333h2.19L8.27 4.51H5.93l9.914 14.823z"/></svg>
+          </a></li>
+          <li><a href="#" aria-label="YouTube" class="soc yt">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a2.99 2.99 0 00-2.104-2.117C19.505 3.5 12 3.5 12 3.5s-7.505 0-9.394.569A2.99 2.99 0 00.502 6.186C0 8.09 0 12 0 12s0 3.91.502 5.814a2.99 2.99 0 002.104 2.117C4.495 20.5 12 20.5 12 20.5s7.505 0 9.394-.569a2.99 2.99 0 002.104-2.117C24 15.91 24 12 24 12s0-3.91-.502-5.814zM9.75 15.5v-7l6 3.5-6 3.5z"/></svg>
+          </a></li>
+          <li><a href="#" aria-label="LinkedIn" class="soc in">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.983 3.5a2.5 2.5 0 11.002 5.002A2.5 2.5 0 014.983 3.5zM.5 9h8.9v14H.5V9zm14.74 0h8.26v14h-8.26v-7.28c0-1.735-.62-2.915-2.175-2.915-1.187 0-1.894.8-2.205 1.575-.114.276-.143.66-.143 1.047V23h-8.26s.11-12.727 0-14h8.26v1.985c1.097-1.69 2.444-1.985 3.86-1.985 2.817 0 4.663 1.84 4.663 5.793V23h-8.26V9z"/></svg>
+          </a></li>
         </ul>
       </div>
       <div class="col">
@@ -172,18 +192,6 @@
       const expanded = navToggle.getAttribute('aria-expanded') === 'true';
       navToggle.setAttribute('aria-expanded', String(!expanded));
       menu.classList.toggle('open');
-    });
-    const submenuToggles = document.querySelectorAll('.submenu-toggle[data-expand-mobile]');
-    submenuToggles.forEach(anchor => {
-      anchor.addEventListener('click', e => {
-        const isMobile = window.matchMedia('(max-width: 820px)').matches;
-        if (!isMobile) return;
-        e.preventDefault();
-        const expanded = anchor.getAttribute('aria-expanded') === 'true';
-        anchor.setAttribute('aria-expanded', String(!expanded));
-        const sub = document.getElementById(anchor.getAttribute('aria-controls'));
-        sub.classList.toggle('open');
-      });
     });
   </script>
 </body>
